@@ -1,0 +1,152 @@
+(footprint "R_Box_L13.0mm_W3.0mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+	(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+	(property "Reference" "REF**"
+		(at 4.5 -3.25 0)
+		(layer "F.SilkS")
+		(uuid "bac26f65-73e4-492a-a4e9-07d7ac8acf7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_Box_L13.0mm_W3.0mm"
+		(at 4.5 3.25 0)
+		(layer "F.Fab")
+		(uuid "c503c5f8-8634-478c-8a9d-d07a33c44eba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0bf96851-1815-4d3e-b7a7-c24bd4ec181b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4619940c-8525-4e7a-95ec-de204dd48b0c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.12 1.5)
+		(end -2.12 -1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5dee954d-ce27-48ca-a3ca-dec1824435e3")
+	)
+	(fp_line
+		(start -2 -1.5)
+		(end 11.24 -1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c077db9-87a7-4f1b-b745-e2c9f417254b")
+	)
+	(fp_line
+		(start 11.12 -1.5)
+		(end 11.12 1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf19dd46-c880-4f4f-9da2-7324b29c80dd")
+	)
+	(fp_line
+		(start 11.12 1.5)
+		(end -2.12 1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd1752b1-9357-4054-9c80-2eb998e5c271")
+	)
+	(fp_rect
+		(start -2.25 -1.5)
+		(end 11.25 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c39a33f2-5eba-4606-8464-c29c5de7ce16")
+	)
+	(fp_rect
+		(start -2 -1.5)
+		(end 11 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4c764814-c56e-4b34-ae8e-640cdadba5f8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.5 0 0)
+		(layer "F.Fab")
+		(uuid "a3cfe706-3f3b-4623-9ba2-acfc882324e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.5 0)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "94395d53-24f7-4912-84ed-c26252ce54ae")
+	)
+	(pad "2" smd rect
+		(at 9.5 0)
+		(size 3 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ac47d70d-0429-4385-9723-6efbd6c2d49b")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,8152 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(net 0 "")
+	(net 1 "Net-(C1-Pad2)")
+	(net 2 "mix")
+	(net 3 "GND")
+	(net 4 "VCC")
+	(net 5 "/Oscillator/SchmittTrigger_In")
+	(net 6 "/Oscillator/SchmittTrigger_Out")
+	(net 7 "/Oscillator1/SchmittTrigger_In")
+	(net 8 "Net-(C2-Pad2)")
+	(net 9 "Net-(C3-Pad2)")
+	(net 10 "/Oscillator2/SchmittTrigger_In")
+	(net 11 "/Oscillator3/SchmittTrigger_In")
+	(net 12 "Net-(C4-Pad2)")
+	(net 13 "Net-(C5-Pad2)")
+	(net 14 "/Oscillator4/SchmittTrigger_In")
+	(net 15 "Net-(C6-Pad2)")
+	(net 16 "/Oscillator5/SchmittTrigger_In")
+	(net 17 "/Oscillator1/SchmittTrigger_Out")
+	(net 18 "/Oscillator2/SchmittTrigger_Out")
+	(net 19 "/Oscillator3/SchmittTrigger_Out")
+	(net 20 "/Oscillator4/SchmittTrigger_Out")
+	(net 21 "/Oscillator5/SchmittTrigger_Out")
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "057ca088-f9df-44a6-a6cd-737cf7a403d9")
+		(at 231.55 132.235)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP3"
+			(at 1.3 -2 0)
+			(layer "F.SilkS")
+			(uuid "fa676055-faba-4685-ae4b-31a15c71a755")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 0)
+			(layer "F.Fab")
+			(uuid "7230aff9-1deb-4e09-bda3-c76a0d59e6bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1ae172b-1bee-48f7-8754-04fb36a652f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e948a3b-93d5-4fe2-81f4-141a176aaf66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a84dd73d-4f45-482c-8236-92ef1bd47ca0")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6f97cbb6-b2e5-4d02-9cf4-78e240e6cb33")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "edad576f-d973-4f3b-aa57-84259473dc35")
+		)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "61e395df-b597-4a56-9023-a0fa624a1ca2")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b74d7d92-1260-42ea-a04c-2cd9d4ee337b")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "08e1e570-c0b8-431d-b8d7-4ab12a3d53e5")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "00b91aae-19b2-434b-aa44-e28955f22f50")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "32589f59-9f17-4ef1-ab08-c5088485794f")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "998bd532-9acc-44bb-85d7-53d19de6c4b5")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "37c08d4f-a85c-4a92-bed2-b5ef273dce9a")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6b067212-b22d-4d58-9033-96c5b1ddd8fa")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "35919d74-1cfe-40d7-85c6-858c6ff2f026")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "13444cae-5501-461e-b712-25829eff1663")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a409d5ce-e5fe-4552-806b-09de793f3cc8")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f7755594-99b3-4d15-8f70-8c2c608b48ca")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8ada279a-fdb3-4724-b72e-bcfd977c3736")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 0)
+			(layer "F.Fab")
+			(uuid "a2cf3eb4-d9e1-4a07-994b-4edae0d21392")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 18 "/Oscillator2/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "ce7f74ab-6aa5-4c13-a10f-e2d81326b308")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "4c3b3201-d9ed-4e37-9ffb-9ceb8a3bb7ce")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "09abca69-5a86-400f-9925-da83f8ddd69e")
+		(at 196.31 151.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R18"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "746f99b1-767e-484f-b4e2-5c2cf2d3b445")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "f772aa02-71df-4675-818a-39ee53a12e6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4212c20-c6fb-4a0d-938b-e72edac647b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88241d6b-c5f5-4af7-852a-0bf88ed00fa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "996e094f-2171-4e53-9d4f-071fc1fd3537")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "69b45511-05cf-48c8-b2ae-93c83146bdca")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "31aa13cf-474a-4f50-8302-f3bdef72ab00")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "46b10869-f293-471d-b1ee-342a86eb32f0")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e4933da3-4012-4088-af97-1960102102c2")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "66e43217-f57b-49f7-8fd4-c65047062b34")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "9ba8afe1-69dc-4ac7-bc26-01f60dacfaad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "Net-(C6-Pad2)")
+			(pintype "passive")
+			(uuid "3fd686cd-ed21-455e-bdf5-3a6699b6fe98")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "445a2422-2021-4330-b97a-ec77ce825167")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "109689fc-66fd-4f16-aa62-d529ada0f285")
+		(at 232.5 120.26)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R7"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "a13abd7c-e87d-49e1-b149-f6a9e79e9c93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "c9e25e08-834f-4ad5-b279-a736351e98af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4d82243-9923-4519-b595-15e17e8fb435")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adeb9230-2c86-4935-ba6a-b4dcdc922f56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dad69c7d-bd51-4683-ae9f-1f82daf52099")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "acf9147f-8747-4075-9385-22fd6c30bfc5")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ec06305c-7eeb-4642-b0f9-370ad4ec4905")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "53913d38-ee68-4c99-9b3d-035f41517ec8")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5fd1194f-8842-42ef-a935-ca0cb3b72597")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "75526571-17ef-4294-8dea-6dd91d8d3018")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "0d55a006-5f41-4be4-8edf-6b6076037dfb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 10 "/Oscillator2/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "fb79d997-6685-4681-ac1c-f01344ae6cf8")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "/Oscillator2/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "6159cacd-a66a-4d36-8097-eba5a8b3f936")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "12052de5-f770-486f-9aa1-512db6fa8a0d")
+		(at 196.31 105.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R15"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "fb0e65ed-e550-4d86-8767-ed082e06d338")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "ad1326c8-2354-47ce-bb39-0fb2ed8ab337")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b469d127-45a9-4d0d-b751-3ddedc1232a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "646d3fa3-8b74-4cfb-acb5-fc70c82a0d9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14d03aba-0f1c-404e-a14b-b8e53f05b252")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "57b16dc7-1b08-4b81-9418-a1b94eabe197")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "becc1d9d-41cf-4517-b19b-fee74c60357f")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6033bd15-bd29-4ece-86f5-2945ce9f3093")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f959a35e-1a86-4351-9d8a-da9251fc1815")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2cce0dcb-70aa-41a8-a196-f9daf1572b80")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "3f04e9f8-8b98-440e-9c6c-19fe442b4a0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "Net-(C5-Pad2)")
+			(pintype "passive")
+			(uuid "968c39f4-6642-4a6f-b996-f9ec755ae4da")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "b27c3691-8b15-4ef3-96b2-2e05ca3f6266")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "132ac18a-199b-45eb-9038-da3a44d641eb")
+		(at 232.5 116.14)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C3"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "1c6b91e2-5cd3-44e1-bf5a-c346be761f30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "13283847-200a-4cbd-86f1-d869cd76573a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c0c14f0-68bb-43f3-ac92-23466ba30043")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10e6caa9-f9bf-4420-80d3-01766d99cbb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ac6fe320-25bd-4b15-8d76-687e934d34f8")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3b0a6511-1c81-47df-b930-7988f94130ea")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "22232ef0-d92f-4017-9c9f-bceb2afba520")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca663411-6ac1-4603-be0b-2d00baed3f63")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8c3af206-3f10-40c5-9329-810b153f0d0c")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "fc27e586-06af-4b7b-b3de-72241e2fd234")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "ad10ff59-ccec-4eec-a5a0-b0e59505eb57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 10 "/Oscillator2/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "fd368cdc-55f6-4011-a702-2af941c7954b")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "Net-(C3-Pad2)")
+			(pintype "passive")
+			(uuid "9b59363f-adab-4e94-94bc-5ed5328c5dc2")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "1c50a30f-1779-4f0d-8e99-e6929b3c16bb")
+		(at 196.31 116.14)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C4"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "752205bd-f8bd-43de-b8ff-67a2cec700cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "a8295a78-829a-42fe-9afa-1b72d7acfe2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8954470-bd31-4079-a7d7-1ebdacedcca9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64506b73-eab2-4152-b620-935f1cc0805f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "744ed1cc-8de3-4e18-a7b6-9439625991e6")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fab65063-3789-43fe-82c8-96fe51973de1")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "529c7036-dedf-41dd-82c9-d97da69b6c30")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "06ce4a01-c389-4be8-b091-e8c8a2a752c7")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b175dc19-b85f-412f-ae3c-028542f2df6b")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "85abd66a-6b91-4ed5-9556-6564261f1f98")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "b5f78c64-8ea1-4341-93a5-a32dc7b0c509")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 11 "/Oscillator3/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "06f22da7-5d19-45bf-8fe8-dddb86a4c717")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(C4-Pad2)")
+			(pintype "passive")
+			(uuid "d54f0685-c18e-48df-8aa6-63e1ff24b5c1")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "1f2851c9-e734-410d-8d55-0fb233bccdb0")
+		(at 180.415 122.08)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV4"
+			(at 6.45 -4.8 180)
+			(layer "F.SilkS")
+			(uuid "4d8095ca-84e0-4439-9475-436f38d97a0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 180)
+			(layer "F.Fab")
+			(uuid "73695f2d-1573-4f82-8d42-c8bb3b80f2d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2eb5681f-72e5-4c68-a2b3-ef7135c5a039")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "352c8442-d181-4250-bd9c-f4c72e91a45f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35bdb328-96fe-443d-bd19-4612f5014ec2")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5b747099-f493-4e6a-9cae-b555687e5e44")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8f2e4350-b7c3-4bdc-9e5a-99b720757eea")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "78222453-8b58-4421-b42f-bbc97ee03dc0")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "30135a39-5cd4-4602-9013-a97ae48ee40a")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "937dc849-de13-4302-bb3b-843923b724d0")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "52f385a6-99b2-4cc4-b756-9e1e5ee6478b")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4a579560-820f-4cec-970f-34356d797362")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6082b693-f59c-417a-ac64-5afa165c2417")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7ac98462-6623-4ffa-ab9b-40e575d12d9f")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f4e733b7-7b59-4133-890f-08e08e9d502c")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bb605824-8d4d-41c0-8762-a389ff2187a5")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ddc8002a-cadb-4585-9046-e4154661bea4")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5f2c39e7-b53e-470d-b234-5a33aa7d9e24")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f6ee33ab-87f0-4573-822b-eeb03397ecb7")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c3e8f141-d08a-4ed5-a952-1f22a01006f6")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7a7577a7-bcd9-4da6-a5c0-a5f7f5185afa")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bb0ee6e9-4b72-4f55-aec5-c8792c07fd68")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 0)
+			(layer "F.Fab")
+			(uuid "0c01ef0e-69f2-44b9-a37f-d7bbcbb8c993")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "ba9364e6-56c9-4f30-b477-e2ef13f8f80e")
+		)
+		(pad "" smd rect
+			(at 7.5 10 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "a64b9ed1-24c3-4d34-8be8-3840ad6a35bb")
+		)
+		(pad "1" smd rect
+			(at 0 0 90)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(C4-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "85103ae8-39bd-4c0b-b140-b02fe2d2fa71")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "3275633b-9222-434c-878f-9d40a8f6b61f")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "d0c76aaf-d6aa-4eec-b1bc-1a0e9588276d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "245f9831-c2d2-4da7-89c5-a984254461fc")
+		(at 216.605 99.08)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV2"
+			(at 6.45 -4.8 180)
+			(layer "F.SilkS")
+			(uuid "f8e9a31a-42ac-4fa7-8ec6-67516c7b8c59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 180)
+			(layer "F.Fab")
+			(uuid "c761c284-57c5-47f1-886a-1c3acbc67d21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29ef38b3-8a4f-41f2-9374-4800f22d83a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce931193-cfd7-4a91-9855-e170d8980344")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e75e36cb-9897-4b99-8fe9-9aeb7c1983d1")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe90c13e-8832-4995-8eff-e28536b8ff01")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "85205249-5acd-4d5f-b4fc-cf1a1e857bc5")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c67ff00-8e7f-4fc3-a711-c34d97de188e")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c16f7b5f-9420-4751-b630-55ac50768828")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "344efafe-090a-45e7-825a-6ba277438a9a")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9854384c-8a50-472d-b8e9-98b0040040bf")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e35195d8-ddd4-43dc-af79-e9a949fa0286")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1eefc372-015d-4cba-aa68-8d0955c8e263")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5f3e9fbf-e456-4660-83d4-856859fa4347")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cf3daa40-dc79-447a-b7f1-2cf02f937629")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6a080188-79f5-4059-ba22-397c7d4af71f")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "93896d8c-4cbc-4569-9872-3cb995f7af13")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b8608848-32c7-4b04-9db3-d684a33a7662")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c3494111-7bab-49d4-9802-673958be82be")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e02f46bc-cce5-440a-b83d-6ea98f95fcab")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7dcba95e-a11c-4b9f-97f8-a40a450b503c")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "92d577dc-ec3a-4d8b-91e1-b894d5fc485b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 0)
+			(layer "F.Fab")
+			(uuid "11e11c11-0d58-44fb-a513-5c6088c0c105")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "f9030619-2529-4774-882c-1110bf2be29b")
+		)
+		(pad "" smd rect
+			(at 7.5 10 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "6b63585c-1043-4ceb-8643-22da5a925664")
+		)
+		(pad "1" smd rect
+			(at 0 0 90)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 8 "Net-(C2-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "cb381e73-a2f7-4d0f-9b30-68bba710a4ce")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "fbdc202f-76d9-49c8-a798-9222259f7e9d")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "4244b1a5-2733-4191-82ca-79789837c5f1")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "271920ec-8fb7-4885-a163-b325668c8289")
+		(at 195.36 155.235)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP6"
+			(at 1.3 -2 0)
+			(layer "F.SilkS")
+			(uuid "49196c00-41d4-411a-9fbf-c9b9d79ebf20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 0)
+			(layer "F.Fab")
+			(uuid "2928617c-de00-42d6-a5cf-bfe8f323cf37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "531b1807-e52b-4336-a565-8d553d3b080b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe6fd3a7-6661-4882-83b7-e5bcdee108c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "56c3adf3-86c7-4e78-9d0f-886dd0c78020")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "740bab98-6170-465b-b505-272d1bf7dfec")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15a57fe2-3214-45c3-acac-a57429e45ad3")
+		)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4ad7fed8-e2ba-4ae6-acb2-8626d729e510")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "31b6b663-c9cd-4453-9ccb-120fb46ab8f1")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8225769b-8328-496c-8999-caa4e6dc6ae2")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dcf9d2ee-5613-47ff-9665-be8370f470dc")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "798e3a66-ba06-4f66-b883-0c38c6ca5cf7")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "30ddc212-fa0a-42e1-9b7d-5a60994def81")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d4d10e6f-045f-4b5d-a0db-58b41b7010ed")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "17210ff8-0ed1-40e9-9a13-309a7d4cffef")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7ceb562e-61f9-48c2-b93c-fb61dc136e49")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bab0eb16-de75-4155-9277-e537b4c75267")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5b211d9f-92dd-4c02-ac5c-6e0882b3adb9")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d9f772de-1111-43f5-ab8f-d785f8be573e")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "26336815-03f2-429e-aeee-118014150e71")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 0)
+			(layer "F.Fab")
+			(uuid "808e8dcb-e2ee-477b-9ec7-88f63e571a29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 21 "/Oscillator5/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "703c1b6a-c25b-4a6b-8e40-e4e3e056b61a")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "7e857254-793a-43a4-a241-ec0d2e2a5648")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "3b228d9f-2863-42da-abba-6ec613e49061")
+		(at 196.31 101.38)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R14"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "392c19ba-0a00-4c06-8f2b-cd08ec2ff417")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "fb41e1a2-e748-4abd-943a-ab3ac084bcbc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e63bc78d-902b-4682-866e-cc08a3f70ae7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7fd743d-c7db-4280-820d-73a779c34ca2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "21c58360-e11e-4ecc-94d7-29c2525702bd")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c41bd9da-c7bc-4f47-91f8-f5310dadcd38")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "feaa6748-1d46-42b5-92f6-a30ac425eb70")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a647c06-be5d-467d-9f95-15da87a0cc4b")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d5494d19-c469-4bbc-99a2-986770dce038")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2a1bef21-5151-451b-a2d4-f4ca8ea6e1f5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "64ff9f45-dcd2-4f96-8c4e-2827f88cad51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "/Oscillator4/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "b2050a90-8f52-403b-b9eb-2afffa5bc2a8")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "Net-(C5-Pad2)")
+			(pintype "passive")
+			(uuid "e82f53bc-bc45-4f65-ae7a-b8bd30dd0a64")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "4192ce19-654e-4c03-a7ac-190ad3a26c20")
+		(at 232.5 93.14)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C2"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "55986ad6-ad86-4793-8691-215bd6c03809")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "a273ca24-f784-4d07-8b19-f39fec96c9df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80ccd7e9-f240-4622-b4ea-76a375545e57")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01dcc462-2e4e-4520-8776-ccd5635e817e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8f691046-ffdc-427e-a1e9-ffe3a960e0a7")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14fa16b8-e4f8-4357-aea8-1449891529fe")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f7843f45-2acd-4abe-a03b-5f635d9b87fe")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c26b7612-0909-4320-a5db-c8c73d259c3b")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "7518db0e-5082-4508-9d44-07912d719a72")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ad0d0a82-113c-4fee-87ae-c134aaf2ed40")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "9d419f21-40f1-442d-acbc-eb458bfe5949")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 7 "/Oscillator1/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "210ecbaa-c63b-44a5-8fb0-0ab06376404a")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 8 "Net-(C2-Pad2)")
+			(pintype "passive")
+			(uuid "cd48dcf9-e834-485e-90a3-1ab09d49448d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "52c5ea96-3c1c-41cb-ba8f-fbd0b184a4d8")
+		(at 73 119 90)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R1"
+			(at 4.5 -3.25 90)
+			(layer "F.SilkS")
+			(uuid "a813bd7a-6573-4170-8c6e-f91878590456")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 90)
+			(layer "F.Fab")
+			(uuid "c4ddae10-07c5-4a53-9308-09cd3e628f1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35a522f4-2d89-4090-a6ef-d9bd7555371a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "547ba74f-a372-446a-968f-42ebddf79335")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "89c3505b-8855-48e2-a44f-73d4f37f03b5")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "014d7603-5094-4126-8d6b-ab316bc3fd42")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b325be5-45e7-45a9-bb2b-237ef8049369")
+		)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "63d399c7-dfa9-48e7-b4cd-b05792b0d4cf")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e11e9e99-04df-43f3-966f-a4b0f8b24c08")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "233ff512-4904-4680-9f05-d5f694a24875")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 90)
+			(layer "F.Fab")
+			(uuid "01199fc5-671b-43d9-ad36-5eb9a5dfec31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0 90)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Oscillator/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "988e00a9-515b-4dad-8325-96ea40b85301")
+		)
+		(pad "2" smd rect
+			(at 9.5 0 90)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "/Oscillator/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "f8a7f81f-082d-4957-a51d-be280231c943")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "540a20fa-1c4f-42b2-87a8-eb09bec94322")
+		(at 72 138.8125 90)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV1"
+			(at 6.45 -4.8 270)
+			(layer "F.SilkS")
+			(uuid "e5aef6e0-17f0-493d-be2d-c22db54a5e41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 270)
+			(layer "F.Fab")
+			(uuid "c3751597-c406-4c85-b0b5-4dfc4702659e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fbe4b56-c983-41c2-b1d6-22cc0410bfe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fc58d7f-93b6-4cfa-8624-7f071321f580")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe3314ae-9b34-492d-b299-d4b2acf4d03b")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d7479d53-476b-48ce-b943-ea9a8323519b")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8a4bf3a6-fcc4-4ea1-8ae0-5edc78f75c42")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dbba9503-3611-4b48-a570-c566b20bcbc1")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "55200845-6e3f-414f-8a17-3f70c8301924")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5c32bb39-f7da-406a-abce-4d92a1efaaf7")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4636beca-7bda-4cc0-8ea3-73fd99af7a98")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b146407d-4d89-45fb-a412-46d4d00379ef")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5a22bc6e-3668-4b40-a0c9-36911fe9a10b")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7d1a43ce-f43c-4a1a-9cba-dd14e7de38da")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "64ea847e-d284-4ba6-b5b0-11798d72f797")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e5345c2b-951d-48d6-8d1a-d36ed74d0ff0")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4f06923b-a2b7-47bb-b8c6-011e3e97b6c7")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "776b8b4d-7226-44aa-8e95-aad95c567039")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2ee88e8c-8369-4bbc-a8ff-4644c83b6f00")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c80b701d-3b5e-489f-b52a-965835731ff5")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6421f9c7-3202-44ae-86b2-604bf139845b")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "55781633-9687-412e-83a8-e6a5fbc0fce4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 90)
+			(layer "F.Fab")
+			(uuid "f64acb5c-6068-4a16-a727-b64691819a2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 180)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "36e512e6-b6e2-4152-bf4d-04ff7254a12d")
+		)
+		(pad "" smd rect
+			(at 7.5 10 180)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "2d3e8b09-e3c8-403c-8aaa-6366e1b9b33e")
+		)
+		(pad "1" smd rect
+			(at 0 0 180)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "Net-(C1-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "79a627ae-fc9d-44d8-a52c-0e355a7828bf")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 180)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "6edde1a3-383a-46d3-a941-221ccd389325")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 180)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "37ec3367-a16b-4942-9b72-96e93f24c9e9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "581a59d4-d853-4514-914f-ec9edeb9b0d9")
+		(at 180.415 99.08)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV5"
+			(at 6.45 -4.8 180)
+			(layer "F.SilkS")
+			(uuid "d6f47214-a678-4889-9444-9af5126d6b63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 180)
+			(layer "F.Fab")
+			(uuid "e4825182-1571-4a93-a3f6-873a4547682c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac45cfc2-7503-4c4a-ae21-8951fc084a25")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c576369e-d1a9-4f4a-9e25-ef4d76831cda")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a30507d5-c857-46f7-a8b7-ae767b3278ad")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f667fb5a-8d88-4178-997b-8e2eccf7135d")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1a25f83f-9633-415c-9583-0cdb00287c52")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc33e3cf-e0a4-4914-a4f6-2eba2ac1a7a7")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "51e10a05-5e17-4753-ab86-1668b7293d7d")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6c4d39e9-a269-447e-b382-3704d03b55b1")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "49b3756e-5cac-4602-8a7c-389ff5f80f95")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ed415932-b3db-422d-8fb2-95684c29053e")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "82d5aa37-6bc4-4f99-b516-0e432ca50b88")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b356d6c3-78df-4024-8ecd-bb70715c7793")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a1ea98e6-59b1-44e3-8169-c85a52533193")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dfd5fc8a-6386-4abd-8143-398a0bbfbbd4")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "49b06d2b-b075-4b05-a823-345b9f13403e")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1caf2314-cc1a-4829-b7cb-f9a0517a69fd")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a3ca1c6c-88ed-4cb9-83f3-5c9cc29a4340")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2cc520e6-44e0-4171-897d-66fe28e24653")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "970bca25-da3c-4003-8279-0f1ae989748e")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e3030a06-9a6c-43b8-beb7-541bf31607b7")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 0)
+			(layer "F.Fab")
+			(uuid "8dbaa67f-d3d2-4150-b6c3-d1bf02c80a8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "e6518b3f-146f-4ef1-bc89-82e098f9f306")
+		)
+		(pad "" smd rect
+			(at 7.5 10 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "c63f1f56-e55a-4b0e-86b4-abfdcb99c280")
+		)
+		(pad "1" smd rect
+			(at 0 0 90)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "Net-(C5-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "1924bf96-e986-4cd3-b5f3-7b3085997477")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "0f1bb0c4-a2e6-48d4-8c53-db2662e22065")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "55b6c8fb-4223-422a-b591-7d08d6493603")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "5966be89-4a96-42f1-86e2-49313b6a1e80")
+		(at 196.31 143.26)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R16"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "7f564885-adc7-4726-b83c-076d9bc98ecf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "6debaf49-2670-4bdd-843f-f2e19c476f0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43782818-20df-433b-9923-68b7c04169d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3de9dd14-c5ed-4731-b703-cb85e423ef14")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c8e7dd7-4c39-4200-8b55-5fdb151d99f6")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "02ac9562-0ccc-4781-a1ad-31efe139dc8a")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e75681b6-3632-4f14-9c01-2da5a669080a")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0673882f-4c42-485c-a3f7-d78ed5b21117")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "743c2d35-8116-40e2-b8ef-0dcb04920947")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "437f533e-9073-4fa9-851c-1bb73e3fc109")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "bb1358f1-42de-4bb6-9f0b-2048e74fd2f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Oscillator5/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "ca2368ae-2e8f-432c-a90e-ebf8a4229b49")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 21 "/Oscillator5/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "2b56ff2d-971f-4bcb-a72f-8794ca25a66b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Connector_1x03_P2.54mm"
+		(layer "F.Cu")
+		(uuid "5b3109dc-eaa8-4fc3-9d1f-d25bdef7980e")
+		(at 67 97.04 180)
+		(descr "Through hole straight socket strip, 1x03, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
+		(tags "Through hole socket strip THT 1x03 2.54mm single row")
+		(property "Reference" "J1"
+			(at 0 -2.77 180)
+			(layer "F.SilkS")
+			(uuid "e5a57494-a043-4700-8ef8-e39fc9a8a36f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 7.85 180)
+			(layer "F.Fab")
+			(uuid "988f6494-7a19-4cfe-b347-b31a7640657e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c91b680-86d0-42a4-bb6c-ece35daf0ec2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebc62039-f7fc-420e-ae5b-c3bff0eae19d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/9ae566ae-2731-4b70-af28-652f96c1b835")
+		(sheetname "/")
+		(sheetfile "simplehumidorgan.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 1.75 6.85)
+			(end -1.8 6.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4142392c-bdbe-49c2-a587-bea583d8deac")
+		)
+		(fp_line
+			(start 1.75 -1.8)
+			(end 1.75 6.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "42a090cb-f7c5-4d1e-8855-153ae4433cc0")
+		)
+		(fp_line
+			(start -1.8 6.85)
+			(end -1.8 -1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "98d9848d-964d-49f6-b98d-ea1aaae2d14d")
+		)
+		(fp_line
+			(start -1.8 -1.8)
+			(end 1.75 -1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6a17b302-26c5-4fa8-a759-9a547ba9068d")
+		)
+		(fp_line
+			(start 1.27 6.35)
+			(end -1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cb1892e8-fb0e-4d39-a3d5-b100bbf489f0")
+		)
+		(fp_line
+			(start 1.27 -0.635)
+			(end 1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "76f70d21-bab4-404a-8ed8-8ba38548e951")
+		)
+		(fp_line
+			(start 0.635 -1.27)
+			(end 1.27 -0.635)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8309b90a-7ac2-4897-a304-cbb98362adad")
+		)
+		(fp_line
+			(start -1.27 6.35)
+			(end -1.27 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f42a64f2-5782-42bd-802c-587030cc805f")
+		)
+		(fp_line
+			(start -1.27 -1.27)
+			(end 0.635 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "433bef6d-c367-4963-b36f-6531736d82d3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.54 270)
+			(layer "F.Fab")
+			(uuid "2a7169cf-7e26-411d-86ba-948f01a9453d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at 0 0 180)
+			(size 4 1.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "mix")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "4322bc8c-cebc-4a72-a19c-3c9ac00e8bcf")
+		)
+		(pad "2" smd rect
+			(at 0 2.54 180)
+			(size 4 1.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "Pin_2")
+			(pintype "passive")
+			(uuid "b9f4fa40-4da0-4f12-8413-1c653281f897")
+		)
+		(pad "3" smd rect
+			(at 0 5.08 180)
+			(size 4 1.7)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 4 "VCC")
+			(pinfunction "Pin_3")
+			(pintype "passive")
+			(uuid "c0fccd44-4a3f-4cff-a7a0-9719705ec36f")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "5f3eb56f-edcc-44a7-a2db-e96c24962d5a")
+		(at 195.36 132.235)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP4"
+			(at 1.3 -2 0)
+			(layer "F.SilkS")
+			(uuid "589e8ecc-8058-4fba-9ba8-0943f6976ac1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 0)
+			(layer "F.Fab")
+			(uuid "599fc1cc-ef67-4884-ba62-23db23317f70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f587211-4558-4f0e-85f8-7753dc4b607e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19fbe11e-5c62-43ff-9a97-05e4241ca532")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a80a5715-5064-49eb-94f2-2c856955711a")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b7ad08a0-a02f-4eed-8f26-447615e1a195")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9797c0be-94e1-4abd-b358-652aec207490")
+		)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "304adcbe-fe2b-41cc-9de9-90e6b8e26faa")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b1cb175-2603-42cc-acb0-dff6fa4fe5cb")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3f991ee3-aa59-4255-ae8f-3e2e45fbb7ee")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8bb43ecb-1a32-444c-8a53-2661d4dbf8f6")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "942cc45d-795c-4500-a5f4-b68248638dd1")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "13bfaf2d-2200-4abc-a323-420734f90f6d")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f7cd8c10-b7e7-4ce2-b989-0a69e560fe8f")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "be823d60-bb2b-4c3e-8d26-17d2f5e35315")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "081e08b7-5bfc-4cf2-9dc7-d051679427e2")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3c2a3fa4-d6a6-4b1e-9600-4e0dba037b8d")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6265c9e2-dd11-4da9-8fef-e0494a06d571")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e5603dc0-fd7f-47fc-a41c-0977c6a56abd")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e1f7060f-c58a-46db-8199-1964225b96bb")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 0)
+			(layer "F.Fab")
+			(uuid "01d3caf4-42a2-42ed-ad23-1a91afbc9282")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 19 "/Oscillator3/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "d97a046b-e8c3-4d52-ad15-b195e941e823")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "f55518f1-97b8-4fd0-89b9-ccba27b68e52")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "741b697c-a1bd-4cf9-bba2-2ea131b7d4b1")
+		(at 69 110 -90)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C1"
+			(at 4.5 -3.25 270)
+			(layer "F.SilkS")
+			(uuid "13dc4b2c-96b8-4e91-af09-a2c2950eb0b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 270)
+			(layer "F.Fab")
+			(uuid "48683cc1-fa6d-420b-a5bd-028ee9fd1fc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c869353b-ffa2-4ca3-990a-81a229604111")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dff0bc9-2258-4e7d-b529-77d838e2a7e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ae49b8a-6905-40e7-a128-1bf45533a05a")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "68b7f0ce-bce5-4cb6-b9e8-5764fe06ef14")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b28db809-71b6-41de-9a3d-ac8607330e74")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "be8475c6-92b9-490a-b42f-f85672ee7354")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "641fb3f5-d910-494a-a192-2255a253ac8d")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "61fc8ef1-27c8-4757-9704-81bc64e48103")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 270)
+			(layer "F.Fab")
+			(uuid "b8544b03-2987-43c6-87a1-9be7fc1d2e88")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0 270)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Oscillator/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "92aa2288-7a59-4637-a490-6a5b7d6abf9b")
+		)
+		(pad "2" smd rect
+			(at 9.5 0 270)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "Net-(C1-Pad2)")
+			(pintype "passive")
+			(uuid "357300b7-9e49-4149-b4c2-9ba73793783d")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "7b49a69c-e8d8-4d88-b82e-064ccb2a388f")
+		(at 232.5 97.26)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R4"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "b2d773e5-d967-41bc-86a1-bf444910f342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "a7095d5e-ba86-4c79-8884-1fdfe0c74bb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0db66db-8eb0-40e0-bf72-35f148790752")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13cd6b6b-6d1a-4dfc-8588-e5488e7ad720")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4aa6ce12-5b81-4df8-aff1-ec981587c027")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b8d3c724-69d2-43ff-834d-6ae6f9acbd96")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c871e21-e47b-42c5-86a4-f704fddaf95e")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b767151c-9db3-4a1e-a7ca-560e364ad3e5")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5544449d-6462-4f60-893d-908d426d33ab")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "650631c7-1066-4eef-af2d-217d7b14ad57")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "26ae2104-d58f-4a18-8645-15f57db04180")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 7 "/Oscillator1/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "d956b993-11b2-48e8-a6fc-d14be67c1c59")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "/Oscillator1/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "7421fb97-591b-4de3-9781-3f4f0a5c6799")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "97ef4fd2-448b-4792-9479-08e4194e481b")
+		(at 195.36 109.235)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP5"
+			(at 1.3 -2 0)
+			(layer "F.SilkS")
+			(uuid "e93c376b-5726-4f44-9476-deb490a8513c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 0)
+			(layer "F.Fab")
+			(uuid "404cb828-005a-4d13-992d-a0261c4a5171")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60f88b69-1577-4f01-944e-1e596f65f33e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4dfc9f67-2f5d-475c-818e-4bb1d5ec0df6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6bb0f830-7632-47e1-b5bc-6de8cbd0e182")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c5bd2941-c46e-4b38-850f-1caed1030f03")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d87e8b78-f399-4c2b-ad9f-be513b6add54")
+		)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "708d4a5a-b192-49f8-9a19-0914d7d5648a")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "425b4409-f25f-4688-9aaa-96012ed8bb6e")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b0ad4476-c23f-4150-83d5-ec6e12e3ef29")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1cad90d1-4b17-4bb9-8a59-8afb989d2d36")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2a1131a0-d162-471f-8fcd-6299aaae023f")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "08dca95e-f07f-41d1-a736-c50cbf21e4ca")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e0ab4e79-e908-4264-af84-1240908853d7")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "df0418c3-a942-44c4-8aba-6dce548c6ffd")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "39486ed4-4a4f-4355-945f-8c5f7cfd7086")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c6163749-8d27-4d88-8b9c-e515e8888aad")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e9c1ab09-9b34-44e3-9d6e-341f764138ea")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2dbaf41b-0c8a-47e8-93b9-7f0877b6f613")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "be199ade-2a64-4796-80e3-743d6bd90c56")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 0)
+			(layer "F.Fab")
+			(uuid "78e682e3-3e5f-4b1e-90d8-d2e728412af5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 20 "/Oscillator4/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "3bb0e084-4ab5-45c9-8f2d-b2ca65ca945a")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "49576c22-6c17-45e8-8eb6-50ae05d34bcb")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "997fc8de-09f5-449a-83d5-a90ac6727fd1")
+		(at 232.5 101.38)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R5"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "f50272d4-5734-47a5-b3ec-368cbd11d4bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "655c4ca5-632a-448f-9467-a6ea1a5e2142")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe3d7d6c-2068-4c6a-80f5-cd7954507aa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "075c000c-1933-43a1-afd9-4f015e03dc53")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a5d72e86-ba1a-48dd-9f4d-1cde4386ee63")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8775602a-43a1-4f29-9413-3e4ad88cb4e6")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a999e0b2-82ef-4ab4-89ec-fc53387d4809")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f9881b65-951a-495d-9bfe-241100abcaa8")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f4b27e5e-30f6-4665-a989-1adb2ac98618")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ad6db91e-6515-4daf-834f-eac7f92d93c1")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "575081ea-cd10-49a4-8b8c-e428644af506")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "/Oscillator1/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "8ba9eb44-732b-4b50-a6ba-4c92b221eec6")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 8 "Net-(C2-Pad2)")
+			(pintype "passive")
+			(uuid "4ea7285b-589a-4562-b853-d911af3cadd9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "9c199979-6c5d-450f-9e04-5433cb1a9bcb")
+		(at 216.605 122.08)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV3"
+			(at 6.45 -4.8 180)
+			(layer "F.SilkS")
+			(uuid "86b7aa25-f373-4daf-aa55-24f7176a5707")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 180)
+			(layer "F.Fab")
+			(uuid "0c4fa4ae-db28-42b9-a6a8-f377c2444cfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81428c0f-c2d8-416f-9df7-a1657a1316fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de705d97-7f39-4991-b2e4-f89574658512")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4d0c6b87-fd93-445c-aa47-7f5d56a7186d")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a3748df3-547f-4246-8a4f-f77aafedcbae")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cb8a2a07-57ab-48c8-ac6b-927bc3099a06")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d5553886-1ff5-4740-9e1f-6dfc521a8778")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "be2d59cc-b66a-428d-a510-0d78fa8decf9")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "30530e0c-c6da-4c2f-9ac7-1423c99fb329")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bb35c128-8a41-40b7-8782-3f3ae164119c")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "79663294-6104-4261-8404-1bb778af9840")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "990e0d2e-518b-4464-98de-55b917fc9eb0")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ce443142-b865-465b-ba07-4ee8907262a0")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "65970ad5-fdde-4062-9831-8770dca78b39")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "72c00f37-1c69-4f0c-b4c0-c1a0a74d353f")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dfa5d895-f247-49d0-bb98-e3e9f261a71c")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6df56b40-a034-41a1-971e-a3b3b73d3482")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "03e159c0-1416-4780-8b19-8e3fb35416fb")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f2bbe01d-9af0-4e1d-b75d-024a573a8dc0")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ad52ae7a-0bda-4a30-bffe-fa64c38ced1e")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "86a9e98a-9dac-48c8-8fd9-22e6d8ae7242")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 0)
+			(layer "F.Fab")
+			(uuid "f525175b-6e5c-4e7c-abcc-ca3846f5e653")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "66f05916-15f5-463a-9b8a-d6ff4f82e106")
+		)
+		(pad "" smd rect
+			(at 7.5 10 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "4fc0fe44-5c2d-4211-9075-fd63dae75f7d")
+		)
+		(pad "1" smd rect
+			(at 0 0 90)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "Net-(C3-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "82b92683-f181-48d9-9ce8-ee4b68d3ed34")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "6f00a884-4ee5-467a-a679-b1c495561f4c")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "5f3cfa7d-cad0-4031-9e9b-a487fa91aa6a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "9ede5fb6-153c-4245-8b29-8dc8b14ee0cc")
+		(at 196.31 139.14)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C6"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "0a065a33-e290-4270-af3e-610e9f35f939")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "41ae031d-a163-484c-89bb-46449a6431ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6111619-327e-472d-aa88-ae79d1543f5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c65ae0f6-5e51-4ddd-b953-dab4ea3ca143")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "76a7759d-90ee-4d56-98f0-88761fe7b0e3")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "27d3f60f-437b-4fd3-a088-dc7efb0ee487")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6586e218-1fb7-425e-9f86-6909351b64a7")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e6ca3331-2b07-46c9-92af-f986e9ab2eca")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "eaa7d4aa-d8ea-41d4-83d5-5c1b199024fe")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "fbe812de-e04b-45d2-a144-af9c8780cdcd")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "6e01a853-6e30-4217-96da-736fdf126fdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Oscillator5/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "f690487e-c817-44ec-8c62-ff8d96aa0a9f")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "Net-(C6-Pad2)")
+			(pintype "passive")
+			(uuid "70560248-c465-43f1-8a64-2aa7bd4d8921")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "9f28b74d-ecdd-485a-bf20-79ba06dec588")
+		(at 196.31 124.38)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R11"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "b78dd843-6a0a-473f-9a5c-edbe37f2554f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "deb9ec3d-b389-49f9-a5f2-c98e3e72d78c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acd9e2ba-635b-43db-9632-fbb81c010d1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "949a891d-1edd-4682-a42f-8bd458b95da8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b47cf6ec-86be-4b68-9f91-694299c005e0")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d4e9413f-d922-4d33-ae56-e6edb1906c9b")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "94603e1e-a417-416a-ae22-8d733de35cb6")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14060e71-4ae6-4546-8e04-d450159f2b3b")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "cc7822d1-3d79-4692-a3f5-abcccc6e206f")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0316e257-95cb-4a79-b3ee-ee4adc5e368e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "145fa6a6-d3f7-49d5-a8a7-6e40ff9a0a0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "/Oscillator3/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "09b1a337-1883-42c2-80d8-2d9b8a5b0386")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(C4-Pad2)")
+			(pintype "passive")
+			(uuid "01ad03d4-0bb0-43b4-ae81-6a1136bb311e")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "a230e1fc-0767-4dd8-81d3-821e2bca55fa")
+		(at 232.5 105.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R6"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "dc9b763c-b946-4fae-9596-b4269c6e7b56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "ec57bbf8-72b2-4162-bf28-054598fb2df7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e233e87-6d87-4133-8e46-731e1cdb9e06")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "711b5bb7-4bd0-4e69-9196-ec731c4e029b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c6e35f1-f41a-46ad-b7e6-ad43005d2d94")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "052670c7-d9be-4e6a-ae7f-68b6bb328038")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d197b533-39db-41d7-8550-871f90d40d2b")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b16cf850-bbd0-4e42-b2b0-8fbc36235160")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "39e244da-fab3-43fe-b04a-ebce971bc6e7")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "77c23e99-2f45-4f13-83e5-dbd687eb48ce")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "ff94a23e-cb96-4361-84ee-eadd4c8aa20c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 8 "Net-(C2-Pad2)")
+			(pintype "passive")
+			(uuid "c16ef964-7dff-43e5-86f8-2f664cd0ebaa")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "19f01619-99f5-4d95-8595-538cbb585a08")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:Potentiometer_Single_P2.54mm"
+		(layer "F.Cu")
+		(uuid "add0ea3e-b648-4e5c-a1b7-b579c445d3b2")
+		(at 180.415 145.08)
+		(descr "Potentiometer, vertical, 9mm, single, http://www.taiwanalpha.com.tw/downloads?target=products&id=113")
+		(tags "potentiometer vertical 9mm single")
+		(property "Reference" "RV6"
+			(at 6.45 -4.8 180)
+			(layer "F.SilkS")
+			(uuid "7aa135a9-f5a4-4440-b92e-d88a67cdb2d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 0 10.11 180)
+			(layer "F.Fab")
+			(uuid "52e3ee92-1da1-4dec-8de2-2a09bfefe0bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e03614b4-4113-4591-b2e1-52034e5fe97f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90431db3-b960-4274-8101-3831e15f0894")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/117782b5-dfb0-402f-81f4-b9713389a091")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 0.88 -2.38)
+			(end 5.6 -2.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "db91adab-0df7-420b-9a2c-63cf8163fe8a")
+		)
+		(fp_line
+			(start 0.88 -1.19)
+			(end 0.88 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bce2ed75-1866-47f5-8702-df978cb4b007")
+		)
+		(fp_line
+			(start 0.88 1.71)
+			(end 0.88 1.18)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e97c1885-b23d-4fad-973a-447867b3ef97")
+		)
+		(fp_line
+			(start 0.88 4.16)
+			(end 0.88 3.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "66cfef19-320c-4e67-9d29-36ee2fc9eea0")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 0.88 5.88)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b3ad5890-d5b5-4817-9210-036a065a8689")
+		)
+		(fp_line
+			(start 0.88 7.37)
+			(end 5.6 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b84539c9-7818-4548-9b96-83b505af586e")
+		)
+		(fp_line
+			(start 9.41 -2.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1a640f15-318a-4d85-933c-5ce29a50d7ee")
+		)
+		(fp_line
+			(start 9.41 7.37)
+			(end 12.47 7.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8d4813b5-7311-4460-890a-341b0ef747f9")
+		)
+		(fp_line
+			(start 12.47 7.37)
+			(end 12.47 -2.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dcded5b7-0f56-4ec7-927d-c22512db63ed")
+		)
+		(fp_line
+			(start -1.15 -4.17)
+			(end -1.15 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "61ef2198-dd70-46f9-b8e2-b35c2414f28d")
+		)
+		(fp_line
+			(start -1.15 9.17)
+			(end 12.6 9.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5a2820aa-494b-4781-95bf-e60d90721a41")
+		)
+		(fp_line
+			(start 12.6 -4.17)
+			(end -1.15 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "60a90096-dedf-440b-aaec-43f4ec1670fb")
+		)
+		(fp_line
+			(start 12.6 9.17)
+			(end 12.6 -4.17)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4e262056-a421-44c8-a375-ff6c11fb7467")
+		)
+		(fp_line
+			(start 1 -2.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7c9f8b0b-d192-4b47-932e-702c2e763a19")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 1 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "20e47555-6271-41d3-ac31-39f7755ad314")
+		)
+		(fp_line
+			(start 1 7.25)
+			(end 12.35 7.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "71e0513f-2ce4-487a-b8c0-8a722e8de8de")
+		)
+		(fp_line
+			(start 12.35 7.25)
+			(end 12.35 -2.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a92b3ae2-dd00-425f-858b-cde281e6889a")
+		)
+		(fp_circle
+			(center 7.5 2.5)
+			(end 7.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "2073843d-8614-43cb-81db-216903e18d4c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 7.62 2.54 0)
+			(layer "F.Fab")
+			(uuid "8c912fb7-887e-4f64-82a5-400c872ba711")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 7.5 -5 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "c0ca4c3a-e16f-471d-92ed-b369ea96c878")
+		)
+		(pad "" smd rect
+			(at 7.5 10 90)
+			(size 5 3.24)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "122a36f1-bc8d-4ec2-ae13-f6f45554fb3d")
+		)
+		(pad "1" smd rect
+			(at 0 0 90)
+			(size 1.8 6.9)
+			(drill
+				(offset 0 -2.55)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "Net-(C6-Pad2)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "7e1f619e-dee0-48f9-889c-56a6ced0d6b0")
+		)
+		(pad "2" smd rect
+			(at -2.55 2.5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "1e44afe5-08dd-4d0c-b5b6-fe2c352b1ad7")
+		)
+		(pad "3" smd rect
+			(at -2.55 5 90)
+			(size 1.8 6.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "3")
+			(pintype "passive")
+			(uuid "327e57f4-fdb5-494b-8e5c-bc8128e16105")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alpha_RD901F-40-00D_Single_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "b0140f1c-d73d-4a5d-bac6-ad0ea7faafd2")
+		(at 76.5 149.96 -90)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP1"
+			(at 1.3 -2 90)
+			(layer "F.SilkS")
+			(uuid "673036ca-ff26-40f4-83c1-69851802d5ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 90)
+			(layer "F.Fab")
+			(uuid "6a8c5be6-e410-4f3d-b445-dc6fe2429156")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "327c86a4-49f5-41f3-ba72-c1be16e59b41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c733a27-33f4-415a-834b-2f45f6e0c73d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6fef609f-3799-4b76-9028-9b3a6de4dc7f")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7122cc32-220e-451f-b8cc-7ad9357dde23")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7e3f959d-bba9-4caa-b415-d74ea29d0f7c")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ee30def1-d94f-44d6-91fb-82aab5cffe99")
+		)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "227b1e9e-7d08-4045-a1d9-b695eb1624e7")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bd11d704-6fbc-4ba8-8823-2a6f03331eb7")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2f281422-3f64-4102-b5b9-fb04c5bccd72")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "69508e29-e2df-4b00-bf95-d9dc72cf739f")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6ed04518-f9e1-48ab-8483-8699ab7db299")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0b3152ac-8910-4095-8d78-b2290f8dc867")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f30cbb28-8b73-4018-b224-ad0fd6ccae73")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e188bceb-683b-4fab-88d3-5ef1d5de82ea")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "03208ced-9e65-4ded-8c93-1282c274e556")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "628a9605-5f51-41ea-a213-0ad66fc56b4b")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "37d707ff-0e16-4a96-a963-90feba688a75")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3953eb5e-bb68-4259-9043-2f884425601a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 90)
+			(layer "F.Fab")
+			(uuid "e6f7b88c-1079-4c2e-84b4-a8976ffce3d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0 270)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 6 "/Oscillator/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "1c282b7b-8f80-4740-bdfd-af26de9d2279")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0 270)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "d3eda45c-2adf-48d4-85b8-009a570cd60c")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "b5749721-69f0-447c-99b1-4df4944ba01a")
+		(at 196.31 97.26)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R13"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "4bf22718-5677-4eb2-ae10-6f6fa8d59414")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "ccd1e048-27ef-42e3-97b6-7fa219b8140d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7a7a465-5c9d-4b41-9a44-4fd1cf97a9d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77a76366-41b5-42cd-a743-94448a635d26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fa23a838-9cd3-46cb-8b91-9ecfc4373d9c")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f42da0ce-9a59-48bd-a679-93322cc8bc1e")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a4456a14-e6fd-4fc7-8eba-0839b9119733")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "422d9eed-bcaa-4386-8eb7-673378f3336d")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "19deedea-afcc-405f-9952-36f1d4c00c09")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "eddfdea1-acfc-43dd-ae0f-d24c14d16940")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "8372ac26-eac2-4226-91a0-b80af961dd53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "/Oscillator4/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "2a14a6c3-518d-431f-b4e9-4f759878a274")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "/Oscillator4/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "7d6f81f5-7aab-418e-802d-f1b3b80bfb0e")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "bbd4bd87-30d5-42c0-9f87-1425f3a24891")
+		(at 232.5 128.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R9"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "ae43c884-53dc-4e19-874a-457f50aac2e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "101e65bc-d0bb-490c-8972-19ac28262318")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f04e46fd-dc1d-4703-9c8e-631df720e80f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2476e51-568c-4a77-b6be-3c85d68d9cda")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "49e4d1ae-5372-40b8-835c-d7b142d8e17b")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c72632b5-0a37-4e26-95c8-49f56f18c2dd")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bcb01301-05b9-4ffd-bcc0-0dd19b92cc8d")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "555db909-cd5a-45ff-a6dc-9793223246c7")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "73ac2a82-ffd1-45d9-8e21-71bc61f3596a")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ec80acdf-f952-4d5f-b04f-e69ff8cdc290")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "91474d44-2b5e-4559-b744-4ea88d5d2c78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "Net-(C3-Pad2)")
+			(pintype "passive")
+			(uuid "3c035168-66f4-478d-9695-449562c2b62c")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "1d7853ca-d71f-4bc3-9edc-dcf0f4521655")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "c6cd6df7-2754-454d-8755-ba1331ccb5be")
+		(at 232.5 124.38)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R8"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "b177290b-bd1e-4f77-9e34-dffb3dda06e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "6b0659ba-422e-4ce0-a3d2-d295749534a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebd7d5fc-1ea8-4c65-bfd2-b473d86488e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c9d67f1-a3c9-4caa-9b05-5679b23d180f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/fe5d2655-fdcf-48f0-a052-dc004157e4b1/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator2/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6110df0c-9c55-44cb-bb83-7b3815656fa8")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c0fe77f8-e81d-4d55-a8c2-645f446d2480")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "88d5f68f-51c5-478a-906b-e51c756791c5")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e9d2a38a-a319-4b3a-b546-580b29c2ebb4")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "b26498c7-8f65-4b03-b253-c37ad8f247f6")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "69094c90-9f5f-425a-bd65-4aa1e92572a3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "adf31101-1a21-4245-9e3e-6721abee674f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "/Oscillator2/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "72fad4cb-232a-412e-8946-10ef92075e83")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "Net-(C3-Pad2)")
+			(pintype "passive")
+			(uuid "817474bc-4242-44b2-90d7-f82a82268934")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "d9185bcd-50aa-46d8-9f76-6d7d272764ef")
+		(at 196.31 120.26)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R10"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "5ee8afbc-e242-4cc3-986d-9ae3187c1385")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "90be8fbb-9f97-4cf7-aad0-75bc81f87d13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcfacc1d-65bf-474e-b869-d105ad1b35ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "362f668b-d3ba-4b9d-9891-171bc6d68987")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ec04bc57-db8a-432d-a357-d2733237a768")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f3bf8dd6-5b7f-4245-b955-6a4aa376a997")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4f6eaf37-17d8-46c7-8401-62a3b235baaa")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a2816fda-9b4f-4f32-996d-266739ea70ed")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "09d84391-e289-4d27-a3d5-f4a0e9e89bff")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "3d9c41d8-fb7a-4c27-9405-9541b3c88943")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "0d853268-fe31-42e3-afc9-0efc0be8fa44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 11 "/Oscillator3/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "556766ce-3042-4abf-b099-56a94f90c15d")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "/Oscillator3/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "fa511770-b4a0-4266-8fea-7b5dec67d97b")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "d9369320-2da9-432a-83d5-04f6409cd492")
+		(at 196.31 128.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R12"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "5402da02-6cb8-48c1-a4ec-03e92593b813")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "8b8fc453-87af-4516-9903-a41f73c3e4b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dab3b1a2-ef00-445a-a71c-5282bcd81087")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83de8b17-4bff-458f-87ff-60cbe0431ee8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/b5fcc789-4111-4d37-8ec2-7507a29f7063/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator3/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c5963b47-503f-4779-b89a-aea9c73c6d00")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "31438532-e9c3-46c9-b475-e1ea3e917c29")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f9fd5fc6-0486-40f8-b152-0edd044c3e41")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "da6f0b47-75b4-4cdf-a5f7-226871c5772c")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c8a00db6-4e0c-4c45-8b4a-7a5b9979fc1a")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "69cb5705-0fb8-4e54-a004-477e1d26a327")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "9b73a67e-7f6b-4229-9d53-9ae06dbb7452")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(C4-Pad2)")
+			(pintype "passive")
+			(uuid "ca61328f-bf88-4c0b-8941-d8544f334b08")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "d0d21aae-3e8f-417b-967a-d412c8516788")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "e0a259c3-93b8-493c-be9a-19e3a6bf6b1b")
+		(at 77 110 -90)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R2"
+			(at 4.5 -3.25 90)
+			(layer "F.SilkS")
+			(uuid "1d146e8a-1ed9-4dd5-9f55-685287133101")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 90)
+			(layer "F.Fab")
+			(uuid "227bf0dd-4f0a-4f79-8b7f-6850e899cff8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3086a4c-6183-432f-a2df-3305b2700687")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac6d28f2-1670-47aa-8c9b-e0259230ff26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "987c5dad-ec5e-41a6-9f2a-e756f4445518")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "92dbc85d-b5f5-4bf2-9318-069eb615ef63")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1d9b697e-6c14-42d3-842b-cf0a88640da2")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6fb29631-9ee5-41d5-b026-632f970fbe31")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "4cc7bfef-f7f8-4f4f-94de-1f438a4f7f96")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "42278cbb-ff79-483a-b997-205ec158d85b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 90)
+			(layer "F.Fab")
+			(uuid "e84753a6-7aee-437b-b59f-f9cbcce7ef7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0 270)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "/Oscillator/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "a1f9dec7-6b58-41cb-bc44-0573ea622399")
+		)
+		(pad "2" smd rect
+			(at 9.5 0 270)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "Net-(C1-Pad2)")
+			(pintype "passive")
+			(uuid "55a6ec0a-1f47-4844-a73a-f42eced0d0bb")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "ef0e60fa-3c14-4a8e-8e02-1dd8b8d9de85")
+		(at 196.31 147.38)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R17"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "0b48c570-bbed-429b-b527-c17f0e3c3f69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "6K8"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "42af9949-ec4c-4c1f-bbec-c924402f9692")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74348df8-2dd5-4716-8062-35196251a364")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6139b30c-96d2-458f-8b81-9741d65a34ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/db016af6-db19-434e-af19-a63466799a9b/9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(sheetname "/Oscillator5/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "06c102d4-cb44-4a29-be4f-580b8d2cf651")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "12726487-db68-4a48-83bf-139aaaba2a39")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a0b7035f-6459-4cd8-ac8b-1feac2336c3d")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "79bff017-b12e-4914-bb2f-c66136778221")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5a8bef41-6365-4c8f-9894-1c48c4a1e3db")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "32a3327f-145c-40c4-afdf-bb6716a241bb")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "b9a9eb24-a8ae-4854-a72f-80b93835a54c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 21 "/Oscillator5/SchmittTrigger_Out")
+			(pintype "passive")
+			(uuid "61b12bf7-6fd5-4547-bc9a-a613dcb593ab")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "Net-(C6-Pad2)")
+			(pintype "passive")
+			(uuid "99f32a27-dbec-451d-a1da-82345668dc21")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(layer "F.Cu")
+		(uuid "f57030ad-9776-41d9-8073-252806ade6a3")
+		(at 231.55 109.235)
+		(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+		(tags "CONN DEV")
+		(property "Reference" "TP2"
+			(at 1.3 -2 0)
+			(layer "F.SilkS")
+			(uuid "851112bd-07e1-46e2-82e4-642d7c187488")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 1.27 2 0)
+			(layer "F.Fab")
+			(uuid "5b2654f8-f386-471b-8b62-41128684c6ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57d02e07-a479-43f9-bf56-afb6e4d304b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90ac3064-dbf6-4af2-b544-0d170ed38106")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/74b0a51b-daec-4285-a381-419fa17e11f4/d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(sheetname "/Oscillator1/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr exclude_from_pos_files)
+		(fp_line
+			(start -1.03 -0.4)
+			(end -0.53 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fe0dffb7-a853-4379-a04a-9ab86ae5750d")
+		)
+		(fp_line
+			(start -1.03 0.4)
+			(end -1.03 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0d3f66a5-2214-4e18-9cdc-6b32d9a7cd4d")
+		)
+		(fp_line
+			(start -0.53 -0.9)
+			(end 3.07 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "aa18bfde-26aa-4daf-abb9-e686560544b6")
+		)
+		(fp_line
+			(start -0.53 0.9)
+			(end -1.03 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2de1a177-5173-4e9a-928b-67894f4f6a1c")
+		)
+		(fp_line
+			(start 3.07 -0.9)
+			(end 3.57 -0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "efdb4007-76c4-4866-a725-a98935bfc211")
+		)
+		(fp_line
+			(start 3.07 0.9)
+			(end -0.53 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5b259a3f-d862-41b0-9faa-02f3a1827606")
+		)
+		(fp_line
+			(start 3.57 -0.4)
+			(end 3.57 0.4)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3d55b5d9-a8c8-43a6-9f79-d9283ab6d7e6")
+		)
+		(fp_line
+			(start 3.57 0.4)
+			(end 3.07 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "01bf4eca-e68f-4bbb-a00f-7af8342ae90c")
+		)
+		(fp_line
+			(start -1.3 -0.5)
+			(end -1.3 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "733d3ed5-94eb-4ccb-bd45-d03eee76ab75")
+		)
+		(fp_line
+			(start -1.3 0.5)
+			(end -0.65 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "514a805c-0be7-488d-9814-af84a05bd798")
+		)
+		(fp_line
+			(start -0.65 -1.15)
+			(end -1.3 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f9b43bce-e493-477b-ad66-639fc1ef1de4")
+		)
+		(fp_line
+			(start -0.65 1.15)
+			(end 3.15 1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6931de06-097c-4938-85ad-9b800b3db60f")
+		)
+		(fp_line
+			(start 3.15 -1.15)
+			(end -0.65 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "97e267c7-3779-40fd-8db0-ef9185965c87")
+		)
+		(fp_line
+			(start 3.15 1.15)
+			(end 3.8 0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5cae2d12-01ba-43df-a6c8-35fe4f4034cc")
+		)
+		(fp_line
+			(start 3.8 -0.5)
+			(end 3.15 -1.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "62413a88-44b3-4fc9-a0d2-9c05ab6e7932")
+		)
+		(fp_line
+			(start 3.8 0.5)
+			(end 3.8 -0.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "364bf6cf-2280-4f06-b6a3-8d9d0f8b4fdd")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.3 -2 0)
+			(layer "F.Fab")
+			(uuid "6ee0d2ff-578f-4a1e-afc1-35d3f9bc0f67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 17 "/Oscillator1/SchmittTrigger_Out")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "832b17bd-fce1-4769-9509-eb081c889656")
+		)
+		(pad "2" thru_hole circle
+			(at 2.54 0)
+			(size 1.4 1.4)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 2 "mix")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "d0bb7740-4978-4451-9881-ac0538431f60")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "handmade:DIP-14_P2.54mm"
+		(layer "F.Cu")
+		(uuid "f68b60aa-cfc2-4282-b271-154436e886d4")
+		(at 72.38 101.75 90)
+		(descr "14-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), LongPads")
+		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil LongPads")
+		(property "Reference" "U1"
+			(at 3.81 -2.33 90)
+			(layer "F.SilkS")
+			(uuid "14fc70a6-2c3a-4d3e-b558-506514e307ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "40106"
+			(at 3.81 17.57 90)
+			(layer "F.Fab")
+			(uuid "06f35ab9-fea8-49cf-92db-81fb0e1a003e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43f01792-58c7-4863-8a13-eec29b471e66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Hex Schmitt trigger inverter"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e75f2fe1-241e-4205-95a8-5a5a0621d298")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "DIP?14*")
+		(path "/42f4089b-7aeb-4f87-8a0d-2a84901ba414")
+		(sheetname "/")
+		(sheetfile "simplehumidorgan.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start 6.06 -1.33)
+			(end 4.81 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2c894908-cbe5-45d6-a66f-fec95491044f")
+		)
+		(fp_line
+			(start 2.81 -1.33)
+			(end 1.56 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ea887adb-6074-4801-bbff-301f4312745b")
+		)
+		(fp_line
+			(start 1.56 -1.33)
+			(end 1.56 16.57)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ce7e0fdb-e066-4cf9-b403-3fc2b42bae88")
+		)
+		(fp_line
+			(start 6.06 16.57)
+			(end 6.06 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cfd6414a-6760-4fd9-b950-d9b7a8bffeba")
+		)
+		(fp_line
+			(start 1.56 16.57)
+			(end 6.06 16.57)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e089a461-4ef9-40a6-ab91-0d2e8fa32831")
+		)
+		(fp_arc
+			(start 4.81 -1.33)
+			(mid 3.81 -0.33)
+			(end 2.81 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0b16f53e-7f71-4610-954b-744c38937374")
+		)
+		(fp_rect
+			(start -1.45 -1.53)
+			(end 9.07 16.77)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d01f7ef7-3e0a-478e-819c-764619d5ac78")
+		)
+		(fp_line
+			(start 6.985 -1.27)
+			(end 6.985 16.51)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "06ee9aaf-d68d-4297-b7b4-f55db1101362")
+		)
+		(fp_line
+			(start 1.635 -1.27)
+			(end 6.985 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f6f07547-be2c-467a-8487-711f671b7268")
+		)
+		(fp_line
+			(start 0.635 -0.27)
+			(end 1.635 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5954ac68-364d-497d-a7c5-4e6dc0e31668")
+		)
+		(fp_line
+			(start 6.985 16.51)
+			(end 0.635 16.51)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1e78bf48-6650-4b47-b8be-1ed3f6d1a8d1")
+		)
+		(fp_line
+			(start 0.635 16.51)
+			(end 0.635 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4368376-2cf7-424d-9240-8373975df6a9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3.81 7.62 0)
+			(layer "F.Fab")
+			(uuid "3e822ee1-e7e5-41d8-8029-7039123b1495")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at 0 0 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.15625)
+			(net 5 "/Oscillator/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "f3761e53-7274-4ae2-9d31-ed3e6eb8f311")
+		)
+		(pad "2" smd oval
+			(at 0 2.54 90)
+			(size 5.2 1.599998)
+			(drill
+				(offset -1.4 0.000001)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "/Oscillator/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "99d76a37-4609-4157-b07e-9de8762b40a7")
+		)
+		(pad "3" smd oval
+			(at 0 5.08 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 7 "/Oscillator1/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "d38b908e-8a55-4db8-b6ee-9e64cbcbb30d")
+		)
+		(pad "4" smd oval
+			(at 0 7.62 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "/Oscillator1/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "f08bfeee-10bc-4575-a59d-f0f6bc4bb96b")
+		)
+		(pad "5" smd oval
+			(at 0 10.16 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 10 "/Oscillator2/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "2d887616-0427-450b-afda-ac03f9a285ae")
+		)
+		(pad "6" smd oval
+			(at 0 12.7 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "/Oscillator2/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "2bc385ce-4154-4dc5-be2d-8234f38c2bf0")
+		)
+		(pad "7" smd oval
+			(at 0 15.24 90)
+			(size 5.2 1.6)
+			(drill
+				(offset -1.4 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pinfunction "VSS")
+			(pintype "power_in")
+			(uuid "72ce6de4-2835-454b-8bd2-db918661c96b")
+		)
+		(pad "8" smd oval
+			(at 7.62 15.24 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "/Oscillator3/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "316e3fbf-5e99-4d47-9434-9d52bdf7c563")
+		)
+		(pad "9" smd oval
+			(at 7.62 12.7 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 11 "/Oscillator3/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "79504b26-92fd-4988-80e5-11ef6e5c9a5d")
+		)
+		(pad "10" smd oval
+			(at 7.62 10.16 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "/Oscillator4/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "9ea65d0a-facd-4c2a-ae9d-9e7c54502e9f")
+		)
+		(pad "11" smd oval
+			(at 7.62 7.62 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "/Oscillator4/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "e4fdd258-76a5-4035-825a-6a9bc90a7c81")
+		)
+		(pad "12" smd oval
+			(at 7.62 5.08 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 21 "/Oscillator5/SchmittTrigger_Out")
+			(pintype "output")
+			(uuid "b8f004cf-eab8-40c7-839c-c74caa55d027")
+		)
+		(pad "13" smd oval
+			(at 7.62 2.54 90)
+			(size 5.079998 1.599998)
+			(drill
+				(offset 1.340001 0.000001)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Oscillator5/SchmittTrigger_In")
+			(pintype "input")
+			(uuid "308e518d-199d-4e7a-8af6-4e8c3e2bc9fe")
+		)
+		(pad "14" smd oval
+			(at 7.62 0 90)
+			(size 5.08 1.6)
+			(drill
+				(offset 1.34 0)
+			)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 4 "VCC")
+			(pinfunction "VDD")
+			(pintype "power_in")
+			(uuid "89374fca-7b8c-4271-9490-ba8e8ba8e12c")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "f97ff67a-e2a8-4862-b37d-738a087eea3f")
+		(at 196.31 93.14)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "C5"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "004f3d74-3455-4e66-85ff-b414b3f091b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10n"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "88a9bc1b-a52c-41db-b3df-a2f52193e6f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "616f923d-c30b-4905-8ca7-07c05ccc96ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1e0c922-b505-46a0-82c6-457060ea99c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/59ceba51-20a8-4b39-b27b-d30b699271cf/03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(sheetname "/Oscillator4/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a75fab2d-4cd7-480e-80f5-33c25adb336f")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ec127673-5f2e-4b0d-b5ff-afae7b6812dc")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2a197d4b-4e20-4f69-96f9-20ea5b5ada86")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "afeb05bb-0114-4951-a176-cf10602a2883")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c8e64305-07ad-45b9-a8e9-9f05042dfaf1")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "65f5a840-9738-465d-a564-f25676b61c99")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "132d052d-4406-4dd3-a571-8f177b293b2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "/Oscillator4/SchmittTrigger_In")
+			(pintype "passive")
+			(uuid "ab715a36-0729-4bc7-b12e-adbadefb9fb6")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "Net-(C5-Pad2)")
+			(pintype "passive")
+			(uuid "1dcb0b2f-ca7d-4fd7-b8fe-55945dac8cf8")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "handmade:R_Box_L13.0mm_W3.0mm"
+		(layer "F.Cu")
+		(uuid "faf5df08-7e2b-4cd9-8148-8953a03b84e3")
+		(at 69.4875 123.5)
+		(descr "Resistor, Box series, Radial, pin pitch=9.00mm, 2W, length*width=13.0*4.0mm^2, http://www.produktinfo.conrad.com/datenblaetter/425000-449999/443860-da-01-de-METALLBAND_WIDERSTAND_0_1_OHM_5W_5Pr.pdf")
+		(tags "Resistor Box series Radial pin pitch 9.00mm 2W length 13.0mm width 4.0mm")
+		(property "Reference" "R3"
+			(at 4.5 -3.25 0)
+			(layer "F.SilkS")
+			(uuid "f6d45c8a-1cf4-4d31-87e1-bddec2c7cea8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3K9"
+			(at 4.5 3.25 0)
+			(layer "F.Fab")
+			(uuid "fca41966-0019-41ff-87dc-a10e3823bc2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f34d07f-3163-4479-86b7-0bf17a12608f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6cc71b6-1b5d-4227-bff6-5f18d5e9018e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/43231636-50e8-4c77-b5ac-e4f1670405f0/19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(sheetname "/Oscillator/")
+		(sheetfile "oscillator.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -2.12 1.5)
+			(end -2.12 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c80700d9-0d4f-4a59-b917-26b55827b66b")
+		)
+		(fp_line
+			(start -2 -1.5)
+			(end 11.24 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1fcb3cff-8ba7-4305-aa63-213500a09993")
+		)
+		(fp_line
+			(start 11.12 -1.5)
+			(end 11.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "29e001a7-12d0-4328-af7d-d87b7e063b22")
+		)
+		(fp_line
+			(start 11.12 1.5)
+			(end -2.12 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "04f742e9-ca24-485a-ab87-0710c18b1e24")
+		)
+		(fp_rect
+			(start -2.25 -1.5)
+			(end 11.25 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "09a6e3ca-ce02-468a-b54c-cbcd3b647206")
+		)
+		(fp_rect
+			(start -2 -1.5)
+			(end 11 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "70c2cf28-57ad-46b5-ba7c-878893fa92f1")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4.5 0 0)
+			(layer "F.Fab")
+			(uuid "3094c720-08af-4adb-847a-f188161d5767")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "Net-(C1-Pad2)")
+			(pintype "passive")
+			(uuid "cfec4541-eaf1-4e23-bd5e-f4e68a81370c")
+		)
+		(pad "2" smd rect
+			(at 9.5 0)
+			(size 3 3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "GND")
+			(pintype "passive")
+			(uuid "6f807d00-262e-4ae3-8da5-484c11c40432")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Box_L13.0mm_W4.0mm_P9.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_rect
+		(start 65 86.5)
+		(end 167 158.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "ea04f99b-a269-4c3a-b334-d37cfe81e3f6")
+	)
+	(segment
+		(start 71.5 122)
+		(end 74.5 122)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "026152e5-0487-4943-ac43-ce8ec4668153")
+	)
+	(segment
+		(start 74.5 122)
+		(end 77 119.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "32aab61b-d8c9-4140-a52f-0e03eb27d52b")
+	)
+	(segment
+		(start 69 119.5)
+		(end 69 123.4875)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "5e63c8f0-61ec-4484-bd47-d2fc26515933")
+	)
+	(segment
+		(start 69 119.5)
+		(end 71.5 122)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "5ed6b801-e8fb-4051-b7a2-675685418ede")
+	)
+	(segment
+		(start 72 126.5125)
+		(end 72 138.8125)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "61e91932-fdca-4e9e-b537-23b978e124f1")
+	)
+	(segment
+		(start 68.9875 123.5)
+		(end 72 126.5125)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "779dd510-993f-4eb1-9c66-b854578d9ebd")
+	)
+	(segment
+		(start 68.9875 119.5125)
+		(end 69 119.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "d1cf90e4-c761-4da0-a074-e621e3c177cb")
+	)
+	(segment
+		(start 69 123.4875)
+		(end 68.9875 123.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "d594ee77-4684-4dbf-9903-c0ae9ce603f7")
+	)
+	(segment
+		(start 75.4355 152.5)
+		(end 70.424 147.4885)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "095cd986-4459-4fcb-8c23-98e49658fe3c")
+	)
+	(segment
+		(start 66.8115 125.676)
+		(end 70.424 129.2885)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "13b0c617-3a41-4216-83fd-990142dd8116")
+	)
+	(segment
+		(start 66.8115 125.676)
+		(end 66.8115 97.2285)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "190f8309-a674-41c9-a0ca-333c037c7090")
+	)
+	(segment
+		(start 70.424 129.2885)
+		(end 70.424 147.4885)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "5fbf78b6-6a3f-42d6-a833-5a8a7221ea7b")
+	)
+	(segment
+		(start 76.5 152.5)
+		(end 75.4355 152.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "ad47b5d7-6ede-484d-a9b1-a6b878117234")
+	)
+	(segment
+		(start 66.8115 97.2285)
+		(end 67 97.04)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "d914a5b2-d571-4799-abce-13fbc2e7ed7f")
+	)
+	(segment
+		(start 86.74 98)
+		(end 87.62 98.88)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "2956f41b-3d20-4961-a599-56445bbc63e2")
+	)
+	(segment
+		(start 70 94.5)
+		(end 73.5 98)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "57a4eed1-1288-4227-b535-89a5805eaa2f")
+	)
+	(segment
+		(start 67 94.5)
+		(end 70 94.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "7397b721-5ee2-490e-8ade-7cc59e25ab84")
+	)
+	(segment
+		(start 87.62 98.88)
+		(end 87.62 101.75)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "774d5518-8a77-46d0-ac17-d5aafb30065a")
+	)
+	(segment
+		(start 73.5 98)
+		(end 86.74 98)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "a0d1d252-113f-4721-91aa-994b16039349")
+	)
+	(segment
+		(start 77 125.4875)
+		(end 77 141.3625)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "d3d0c133-6858-428d-aa2b-8fd3a3bf7f96")
+	)
+	(segment
+		(start 74.5 143.3625)
+		(end 77 143.3625)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "d4460481-244f-44e1-af9c-a6860ba643ec")
+	)
+	(segment
+		(start 78.9875 123.5)
+		(end 77 125.4875)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 3)
+		(uuid "face8815-b84b-4e46-8b8f-5d14ab012c63")
+	)
+	(segment
+		(start 70.21 91.96)
+		(end 72.38 94.13)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 4)
+		(uuid "db1c31de-ae27-44b0-b34b-a9513796b3ef")
+	)
+	(segment
+		(start 67 91.96)
+		(end 70.21 91.96)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 4)
+		(uuid "fcc0d94b-6560-4034-91b6-5c6c6dc96938")
+	)
+	(segment
+		(start 73 116)
+		(end 73 119.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "33d614ae-7c87-432e-98b9-0eec407d0dbb")
+	)
+	(segment
+		(start 69 105.13)
+		(end 72.38 101.75)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "803476ce-b4ad-4ddf-8578-7619bdfca4d7")
+	)
+	(segment
+		(start 69 112)
+		(end 73 116)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "83043612-dbda-47ba-96ec-9da281d70978")
+	)
+	(segment
+		(start 69 109.5)
+		(end 69 112)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "90bbef8f-522b-452b-9ea8-04ab690e9f95")
+	)
+	(segment
+		(start 69 109.5)
+		(end 69 105.13)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 5)
+		(uuid "b5fc975a-cd0c-4129-8997-21f7db42f4c5")
+	)
+	(segment
+		(start 73 109.5)
+		(end 74.24649 109.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "04778822-7edd-4864-8055-903ae4034e87")
+	)
+	(segment
+		(start 77 109.5)
+		(end 82 114.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "2c699e53-fbd6-4799-97a1-c0fc28c4ec3b")
+	)
+	(segment
+		(start 82 114.5)
+		(end 82 125.8405)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "6294e650-3b4c-4c7c-a50c-80ac195eee64")
+	)
+	(segment
+		(start 82 125.8405)
+		(end 78.576 129.2645)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "8eee24dc-5ee9-43ef-8125-dd7f461c5567")
+	)
+	(segment
+		(start 78.576 147.884)
+		(end 76.5 149.96)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "a5c13013-9d7a-4b84-b314-7cbe3c5eef08")
+	)
+	(segment
+		(start 78.576 129.2645)
+		(end 78.576 147.884)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "b3b81fdf-4058-420e-b0ca-5e190006db1e")
+	)
+	(segment
+		(start 73 109.5)
+		(end 74.92 107.58)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "b56c4ec6-5575-4a3f-bbfc-1d88a81e3145")
+	)
+	(segment
+		(start 74.92 107.58)
+		(end 74.92 101.75)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "b7b416ab-3219-43d9-acf6-698be38ff2a3")
+	)
+	(segment
+		(start 73 109.5)
+		(end 77 109.5)
+		(width 0.75)
+		(layer "F.Cu")
+		(net 6)
+		(uuid "f268d341-2977-420f-8346-8a2a26c70279")
+	)
+	(embedded_fonts no)
+)

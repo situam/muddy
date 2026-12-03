@@ -1,0 +1,327 @@
+(footprint "DIP-14_P2.54mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "14-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), LongPads")
+	(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil LongPads")
+	(property "Reference" "REF**"
+		(at 3.81 -2.33 0)
+		(layer "F.SilkS")
+		(uuid "46454eed-bd53-4277-abdf-4184737ebc59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DIP-14_P2.54mm"
+		(at 3.81 17.57 0)
+		(layer "F.Fab")
+		(uuid "3e0b241a-e7db-4a44-aac9-c20a4ea3125b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "840ea8d5-04de-49db-aa65-37ad5cf9a357")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d1dfa6c-1b26-4d36-8457-4f0b4711b624")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 1.56 -1.33)
+		(end 1.56 16.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "95ddea0e-a5e9-48e8-b412-807b151ae191")
+	)
+	(fp_line
+		(start 1.56 16.57)
+		(end 6.06 16.57)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "238f67da-d469-4f2c-89dc-f49bcd4fc2ba")
+	)
+	(fp_line
+		(start 2.81 -1.33)
+		(end 1.56 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a910b314-9999-4333-9ab7-32f6b9da57fc")
+	)
+	(fp_line
+		(start 6.06 -1.33)
+		(end 4.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eecdf1f1-19a2-41a4-9630-7b0290898821")
+	)
+	(fp_line
+		(start 6.06 16.57)
+		(end 6.06 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a4d887b-6e47-4a01-887a-b1460171cdac")
+	)
+	(fp_arc
+		(start 4.81 -1.33)
+		(mid 3.81 -0.33)
+		(end 2.81 -1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "333fa2e6-7460-4a21-8b7c-f4ab5459cfdb")
+	)
+	(fp_rect
+		(start -1.45 -1.53)
+		(end 9.07 16.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4350de03-4a38-4099-885c-18ba0d3557ce")
+	)
+	(fp_line
+		(start 0.635 -0.27)
+		(end 1.635 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4207190a-11ed-44de-a967-e13b225f32d2")
+	)
+	(fp_line
+		(start 0.635 16.51)
+		(end 0.635 -0.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "768af59e-bcae-4168-a520-04ad128f9379")
+	)
+	(fp_line
+		(start 1.635 -1.27)
+		(end 6.985 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6517b62f-cdc2-4388-9f5a-e021c5d2865b")
+	)
+	(fp_line
+		(start 6.985 -1.27)
+		(end 6.985 16.51)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "61d0a4b2-4721-4e8b-bd94-1543eba915ca")
+	)
+	(fp_line
+		(start 6.985 16.51)
+		(end 0.635 16.51)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d43405d3-bfb5-4405-a00f-f85dfb0bbc0c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.81 7.62 90)
+		(layer "F.Fab")
+		(uuid "36ccc5f4-42da-4711-822a-428a98f462d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15625)
+		(uuid "fcc455a5-543f-4ec7-922f-4bf6c8dcc0c0")
+	)
+	(pad "2" smd oval
+		(at 0 2.54)
+		(size 5.2 1.599998)
+		(drill
+			(offset -1.4 0.000001)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f61635e1-2e86-48c3-95a0-509b3726262b")
+	)
+	(pad "3" smd oval
+		(at 0 5.08)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9376958-e89d-4919-98eb-0c0dc83e5bd5")
+	)
+	(pad "4" smd oval
+		(at 0 7.62)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6031feb4-bc12-4b4b-83ee-5995ae5d3ab6")
+	)
+	(pad "5" smd oval
+		(at 0 10.16)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9bdbecf1-7d84-4b7f-830e-ef743d7cdb92")
+	)
+	(pad "6" smd oval
+		(at 0 12.7)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ed6c04a4-6c1e-4816-bff0-0e7cc802ab18")
+	)
+	(pad "7" smd oval
+		(at 0 15.24)
+		(size 5.2 1.6)
+		(drill
+			(offset -1.4 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fec7d2ce-f63b-4073-86c7-a3eb9a7771e8")
+	)
+	(pad "8" smd oval
+		(at 7.62 15.24)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "03a3dfd6-aa6e-429b-85b1-451b9bb89a7c")
+	)
+	(pad "9" smd oval
+		(at 7.62 12.7)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3e43eeec-571b-44b6-8990-c77f36d5f260")
+	)
+	(pad "10" smd oval
+		(at 7.62 10.16)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c44d982d-c4a0-4b13-8b32-d85571702067")
+	)
+	(pad "11" smd oval
+		(at 7.62 7.62)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "514528ba-f5fb-4dc6-8250-09ae86589fc4")
+	)
+	(pad "12" smd oval
+		(at 7.62 5.08)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1cfbee2e-afc4-4322-aed3-dd6c45feaeaa")
+	)
+	(pad "13" smd oval
+		(at 7.62 2.54)
+		(size 5.079998 1.599998)
+		(drill
+			(offset 1.340001 0.000001)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ccd52199-464f-41ba-8a11-4dd79591bcd8")
+	)
+	(pad "14" smd oval
+		(at 7.62 0)
+		(size 5.08 1.6)
+		(drill
+			(offset 1.34 0)
+		)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f2c2bab6-04c2-4153-9d85-f5375a59a20e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

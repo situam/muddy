@@ -1,0 +1,1597 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e402bb3c-35e1-47b7-98ff-63f4513bb6cc")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:TestPoint_2Pole"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_2Pole"
+				(at 0 -1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2-polar test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_2Pole_0_1"
+				(circle
+					(center -1.778 0)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 0)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Potentiometer"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Potentiometer_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 133.35 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0de19fa9-d74c-47e1-a6fb-742f69d77a99")
+	)
+	(junction
+		(at 133.35 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14c1386c-85bf-4ee0-9c1e-b183f267b5cd")
+	)
+	(junction
+		(at 110.49 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "190356c9-d4f0-4a00-8272-b74da1fc080e")
+	)
+	(junction
+		(at 110.49 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26de4aa8-a225-45ac-a26a-4fbd21deb8b9")
+	)
+	(wire
+		(pts
+			(xy 133.35 99.06) (xy 133.35 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20e849e6-2eda-4073-8f95-63ab35f83c73")
+	)
+	(wire
+		(pts
+			(xy 133.35 76.2) (xy 139.7 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b6a2ffb-5694-4f9c-a908-3181244a1e1d")
+	)
+	(wire
+		(pts
+			(xy 133.35 91.44) (xy 133.35 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4251dfcb-75b9-4945-8335-5a5a9d008ae5")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 125.73 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "433e79e9-4e6f-40fc-8089-aad7a625ccf6")
+	)
+	(wire
+		(pts
+			(xy 125.73 87.63) (xy 121.92 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4acb48f3-f06e-4a3d-b0bf-3ccd335a2a00")
+	)
+	(wire
+		(pts
+			(xy 110.49 95.25) (xy 110.49 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a0a956a-e513-469c-8b74-0ba1f782b508")
+	)
+	(wire
+		(pts
+			(xy 133.35 83.82) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad27f44-1e5b-4157-adfc-d0783d5c9c58")
+	)
+	(wire
+		(pts
+			(xy 110.49 110.49) (xy 110.49 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e50e362-dc31-41d8-b4fa-8c355927ec6d")
+	)
+	(wire
+		(pts
+			(xy 110.49 99.06) (xy 133.35 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4fbfec2-bf49-4d1a-a883-424a6f22102b")
+	)
+	(wire
+		(pts
+			(xy 110.49 99.06) (xy 110.49 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd5ad7d1-2ef8-40fd-89e0-73f33dae2233")
+	)
+	(wire
+		(pts
+			(xy 110.49 87.63) (xy 114.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c531c060-b3d5-42ef-a5c7-930bbc67b365")
+	)
+	(wire
+		(pts
+			(xy 110.49 87.63) (xy 110.49 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb133b36-d11d-4a0f-93a3-c9b27f065895")
+	)
+	(wire
+		(pts
+			(xy 133.35 114.3) (xy 133.35 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb9d2be-b8a0-45a4-bd17-64fc7f8ad06f")
+	)
+	(wire
+		(pts
+			(xy 110.49 110.49) (xy 114.3 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45ff842-471d-479d-9efa-3aa9b4548dfd")
+	)
+	(wire
+		(pts
+			(xy 114.3 110.49) (xy 114.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeb58c9c-3162-4136-8b0e-e02e0cbea260")
+	)
+	(wire
+		(pts
+			(xy 125.73 76.2) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0dbb662-613a-44c5-b01a-a78332d51b8c")
+	)
+	(hierarchical_label "SchmittTrigger_In"
+		(shape input)
+		(at 110.49 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5767e677-76f4-43b8-84b6-d68dfd3a12e6")
+	)
+	(hierarchical_label "SchmittTrigger_Out"
+		(shape output)
+		(at 125.73 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8e53d8f-550d-49b9-b6cc-99ad65099270")
+	)
+	(hierarchical_label "Oscillator_Out"
+		(shape output)
+		(at 149.86 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eeefac29-4c24-4f76-87d5-d116a1cb76ce")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 110.49 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03957fe7-cf32-4afd-8891-2dad4b45086d")
+		(property "Reference" "C1"
+			(at 113.03 91.4462 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10n"
+			(at 113.03 93.9862 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "handmade:R_Box_L13.0mm_W3.0mm"
+			(at 110.49 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 110.49 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b8127b3c-a258-4dd1-881a-bd7f43be69e9")
+		)
+		(pin "2"
+			(uuid "8b94aaff-bb83-4014-b85a-397bf7167d70")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "C6")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 110.49 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bd15ed4-bcf4-427c-96eb-6725b8f3b755")
+		(property "Reference" "#PWR03"
+			(at 110.49 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2e3028e2-ccb3-40bc-a973-168a0ad975bc")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "#PWR03")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "#PWR013")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "#PWR015")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 110.49 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "117782b5-dfb0-402f-81f4-b9713389a091")
+		(property "Reference" "RV1"
+			(at 107.95 105.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100K"
+			(at 107.95 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "handmade:Potentiometer_Single_P2.54mm"
+			(at 110.49 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 110.49 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 110.49 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "05d5185d-b782-4a96-af00-d7b61d254245")
+		)
+		(pin "3"
+			(uuid "be05f13f-19fa-4616-b94f-5016706e240e")
+		)
+		(pin "2"
+			(uuid "ad6518db-4616-4a1f-ba51-fb710d38244c")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "RV1")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "RV5")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "RV2")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "RV4")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "RV6")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "RV3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 133.35 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19b29cea-95aa-42ba-a8b1-8da93d53c350")
+		(property "Reference" "R3"
+			(at 135.89 105.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3K9"
+			(at 135.89 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "handmade:R_Box_L13.0mm_W3.0mm"
+			(at 131.572 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 133.35 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7bac5dab-ef6e-4717-bc5c-43d5c272f5cc")
+		)
+		(pin "2"
+			(uuid "30245315-16c0-41dd-abb9-4746f792fde7")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "R18")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 133.35 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a2a5e54-03ff-4418-b894-a8bff5e4d3ed")
+		(property "Reference" "R2"
+			(at 135.89 86.3599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6K8"
+			(at 135.89 88.8999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "handmade:R_Box_L13.0mm_W3.0mm"
+			(at 131.572 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 133.35 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 133.35 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1327dae-bd3a-4c87-81d8-b8675b156d9b")
+		)
+		(pin "2"
+			(uuid "09235fdc-4862-4739-8251-cb802466594c")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "R11")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "R17")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 118.11 87.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b277c3f9-2c5f-4dcd-b5ef-adca9dba1ea4")
+		(property "Reference" "R1"
+			(at 118.11 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3M3"
+			(at 118.11 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "handmade:R_Box_L13.0mm_W3.0mm"
+			(at 118.11 89.408 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 118.11 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 118.11 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "215d40fb-e436-46f4-a0c2-7844b0b512d2")
+		)
+		(pin "2"
+			(uuid "b15e286d-5ee2-4f62-adf6-d47fc78d4aba")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "R4")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "R10")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "R16")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_2Pole")
+		(at 144.78 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d75c0928-7b82-457d-b63b-34e93258f1e4")
+		(property "Reference" "TP1"
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 144.78 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+			(at 144.78 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2-polar test point"
+			(at 144.78 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "44fab422-628a-4466-b896-c09f2de27518")
+		)
+		(pin "1"
+			(uuid "9dd2e041-4083-418e-ad42-ac2a968e433a")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "TP1")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "TP5")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "TP2")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "TP4")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "TP6")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9855923-bc25-4ed4-856d-1c7735c7c3c8")
+		(property "Reference" "#PWR02"
+			(at 133.35 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.35 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "60b2842c-c59e-4bfa-9a2e-80abd6519351")
+		)
+		(instances
+			(project "simplehumidorgan"
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/43231636-50e8-4c77-b5ac-e4f1670405f0"
+					(reference "#PWR02")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/59ceba51-20a8-4b39-b27b-d30b699271cf"
+					(reference "#PWR014")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/74b0a51b-daec-4285-a381-419fa17e11f4"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/b5fcc789-4111-4d37-8ec2-7507a29f7063"
+					(reference "#PWR012")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/db016af6-db19-434e-af19-a63466799a9b"
+					(reference "#PWR016")
+					(unit 1)
+				)
+				(path "/a328fb03-9766-42d7-a6a8-dfd35bedd809/fe5d2655-fdcf-48f0-a052-dc004157e4b1"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
