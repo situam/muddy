@@ -1,4 +1,7 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "handmade")(type "KiCad")(uri "${KIPRJMOD}/handmade.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "handmade") (type "KiCad") (uri "${KIPRJMOD}/handmade.pretty") (options "") (descr ""))
+	(lib (name "handmade") (type "KiCad") (uri "${KIPRJMOD}/handmade.pretty") (options "") (descr ""))
+	(lib (name "handmade") (type "KiCad") (uri "${KIPRJMOD}/handmade.pretty") (options "") (descr ""))
+	(lib (name "humistor") (type "KiCad") (uri "${KIPRJMOD}/humistor.pretty") (options "") (descr ""))
 )

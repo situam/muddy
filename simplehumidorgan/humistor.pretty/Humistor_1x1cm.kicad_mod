@@ -1,0 +1,206 @@
+(footprint "Humistor_1x1cm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Test point with 2 pins, pitch 2.54mm, drill diameter 0.8mm")
+	(tags "CONN DEV")
+	(property "Reference" "TP1"
+		(at 1.3 -2 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "48f56510-71d2-4b8f-90fd-0d2545246db4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 1.27 2 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d1e38cc-7fca-4c52-80a7-72877823738c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77c3d6e4-d7f5-4644-9f3a-cd89adacad33")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2-polar test point"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dec30607-e220-423f-aeb6-fe318464e401")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Pin* Test*")
+	(sheetname "/Oscillator/")
+	(sheetfile "oscillator.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -5)
+		(end -5 5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "c67eb1d3-a1e0-4dd0-bb03-597b4c5a38c0")
+	)
+	(fp_line
+		(start -4 -4)
+		(end 5 -4)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "044bd648-2fe9-48f1-aab9-5f832211c4d1")
+	)
+	(fp_line
+		(start 4 -3)
+		(end -5 -3)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "fd8c346e-98a1-4400-a62a-8dc9995aeaa3")
+	)
+	(fp_line
+		(start 4 -1)
+		(end -5 -1)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "91fab247-b0e2-4863-90d3-bafc6edb075b")
+	)
+	(fp_line
+		(start 4 1)
+		(end -5 1)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "ce37ebf3-d20b-475b-b502-f4e4fe5eeab1")
+	)
+	(fp_line
+		(start 4 3)
+		(end -5 3)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "dc6d77c6-3696-4b9e-97bf-73f8ac902ab0")
+	)
+	(fp_line
+		(start 4 5)
+		(end -5 5)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "3d4fc144-7bb4-49fa-a21d-6d42f99cb01e")
+	)
+	(fp_line
+		(start 5 -4)
+		(end 5 6)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "5f465c53-e659-4790-9a6a-b0a1542b1c50")
+	)
+	(fp_line
+		(start 5 -2)
+		(end -4 -2)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "4898789b-c132-4670-8d0a-8af986f87c32")
+	)
+	(fp_line
+		(start 5 0)
+		(end -4 0)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "ae52f351-ea8e-4181-8cc2-b42bf06e5a67")
+	)
+	(fp_line
+		(start 5 2)
+		(end -4 2)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "38a68db1-13c8-49f7-983d-fd517a901059")
+	)
+	(fp_line
+		(start 5 4)
+		(end -4 4)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "39630d1e-516c-47c6-9899-d97394609ab1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.3 -2 180)
+		(layer "F.Fab")
+		(uuid "f6418c8f-efb5-4a6f-9a1d-96ccc9f0728a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at -5 -5)
+		(size 1.4 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a598f684-f86d-4054-9ad8-0dddcb56a9e9")
+	)
+	(pad "2" smd circle
+		(at 5 6)
+		(size 1.4 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4de867eb-8d83-4711-8dce-7f4eef9c61b4")
+	)
+	(embedded_fonts no)
+)
